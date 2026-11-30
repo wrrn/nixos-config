@@ -48,13 +48,14 @@ in
     };
 
     casks = [
-      "cold-turkey-blocker"
       "dayflow"
       "little-snitch" # It needs to be installed to the /Applications directory.
       "lunar"
       "leader-key"
       "calibre"
       "rcmd"
+      "bambu-studio"
+      "moonlight"
     ];
   };
 }
