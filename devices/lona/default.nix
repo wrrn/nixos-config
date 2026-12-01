@@ -27,6 +27,7 @@ in
     ./external-keyboard.nix
     ./wifi.nix
     ./http.nix
+    ./disk-unlock.nix
 
     home-manager.nixosModules.home-manager
     wrrnhosts.nixosModules.hosts
