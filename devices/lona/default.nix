@@ -28,6 +28,7 @@ in
     ./wifi.nix
     ./http.nix
     ./disk-unlock.nix
+    ./autologin.nix
 
     home-manager.nixosModules.home-manager
     wrrnhosts.nixosModules.hosts
