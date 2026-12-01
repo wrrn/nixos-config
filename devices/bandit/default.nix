@@ -27,7 +27,7 @@ in
     ../../modules/1password
     ../../modules/apps
     ../../modules/corpoware
-    ../../modules/cold-turkey
+    # ../../modules/cold-turkey
     ../../modules/productivity
     ../../modules/build-tools
     # ## TODO: Use maccy as clipboard in macos
