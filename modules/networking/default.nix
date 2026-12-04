@@ -13,10 +13,13 @@ in
       linux = ./linux.nix;
       darwin = ./darwin.nix;
     })
+
     (lib.systemModule {
       linux = ./dnsmasq.nix;
       darwin = { };
     })
+
+    ./wireguard.nix
   ];
 
   networking.hostName = hostname;
