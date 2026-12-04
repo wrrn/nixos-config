@@ -1,5 +1,4 @@
-_:
-{
+_: {
   system.keyboard = {
     enableKeyMapping = true;
     remapCapsLockToControl = true;
@@ -25,4 +24,6 @@ _:
       RunAtLoad = true;
     };
   };
+
+  services.karabiner-elements.enable = true;
 }
