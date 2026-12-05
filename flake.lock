@@ -128,11 +128,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796650087,
-        "narHash": "sha256-tKQwdc4fPFKwxlgZ7Rp2pncXzmrYipRM9pVu5ezNwSQ=",
+        "lastModified": 1796814971,
+        "narHash": "sha256-dYr5oYe0vQedD5K5FE81Ybc+MI5i78qkjSfL8fzk/BU=",
         "owner": "~warren",
         "repo": "dotfiles",
-        "rev": "7234971a32f444fa9076e4a7d58a0f69433d8cdc",
+        "rev": "581712cce15fa4cd8b35cb5450cc57d605e5c594",
         "type": "sourcehut"
       },
       "original": {

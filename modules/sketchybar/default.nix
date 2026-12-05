@@ -5,22 +5,21 @@
 }:
 let
   inherit (device-conf) username;
+
+  # nixpkgs builds sbarlua against Lua 5.5 (lib/lua/5.5/sketchybar.so), so the
+  # interpreter must be 5.5 too. withPackages wraps `lua` with LUA_CPATH set,
+  # so sketchybarrc can `require("sketchybar")` without touching package.cpath.
+  sketchybarLua = pkgs.lua5_5.withPackages (_: [ pkgs.sbarlua ]);
 in
 {
   services.sketchybar = {
     enable = true;
-    extraPackages = [
-      pkgs.lua5_4_compat
-      pkgs.sbarlua
-    ];
+    # Put on the service's PATH, where sketchybarrc's `#!/usr/bin/env lua`
+    # finds it.
+    extraPackages = [ sketchybarLua ];
   };
 
   home-manager.users.${username} = {
-    home.packages = [
-      pkgs.lua5_4_compat # We use lua to configure it
-      pkgs.sbarlua # The lua library that we use to configure it
-    ];
-
     wrrn.dotfiles.sketchybar.enable = true;
   };
 }

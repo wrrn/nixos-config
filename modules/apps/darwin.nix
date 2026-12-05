@@ -56,6 +56,7 @@ in
       "rcmd"
       "bambu-studio"
       "moonlight"
+      "stablebar"
     ];
   };
 }
