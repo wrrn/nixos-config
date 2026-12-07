@@ -12,6 +12,9 @@ in
   home-manager.users.${username} = {
     programs.waybar = {
       enable = true;
+      # 0.16.0+ for pulseaudio/slider `target: source`; earlier versions
+      # display the mic level but set the speaker volume when dragged.
+      package = pkgs.master.waybar;
       systemd.enable = true;
     };
 
