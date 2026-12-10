@@ -128,11 +128,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796814971,
-        "narHash": "sha256-dYr5oYe0vQedD5K5FE81Ybc+MI5i78qkjSfL8fzk/BU=",
+        "lastModified": 1796904859,
+        "narHash": "sha256-fi3EvLYvwJr6V8/GvhqaKs8cKE5Y03unKoLqpek8eEQ=",
         "owner": "~warren",
         "repo": "dotfiles",
-        "rev": "581712cce15fa4cd8b35cb5450cc57d605e5c594",
+        "rev": "895bd1a6d367b181b182d1df4cb55473749c1cfd",
         "type": "sourcehut"
       },
       "original": {
@@ -808,11 +808,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794261091,
-        "narHash": "sha256-JehR2gPZggwwi4lF4UW3KFSoGNL1zTXBFegG9Pvo40I=",
+        "lastModified": 1796807975,
+        "narHash": "sha256-jZracsK04tcES2p6k727NZTp1rnp3Pv+2p5cFPwZxBA=",
         "owner": "karinushka",
         "repo": "paneru",
-        "rev": "24edaa97c52b785d8d1ce88d1359a088c5a865c2",
+        "rev": "6e9ccda9e623e5bb775fcaae24aa6f4741a3962b",
         "type": "github"
       },
       "original": {
